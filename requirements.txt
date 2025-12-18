@@ -1,0 +1,12 @@
+# Requirements.txt compatible Python 3.13
+# Versions mises à jour pour compatibilité
+
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+numpy>=1.26.0
+nltk>=3.8.1
+streamlit>=1.28.0
+plotly>=5.17.0
+matplotlib>=3.8.0
+tqdm>=4.66.0
+fpdf>=1.7.2

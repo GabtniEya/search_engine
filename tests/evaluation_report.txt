@@ -1,0 +1,53 @@
+======================================================================
+RAPPORT D'ÉVALUATION DU MOTEUR DE RECHERCHE
+======================================================================
+
+RÉSUMÉ GÉNÉRAL
+----------------------------------------------------------------------
+Nombre de requêtes évaluées: 5
+Précision moyenne: 0.1600
+Rappel moyen: 0.4000
+F-mesure moyenne: 0.2286
+MAP (Mean Average Precision): 0.3294
+
+RÉSULTATS PAR REQUÊTE
+----------------------------------------------------------------------
+
+Requête 1: "intelligence artificielle"
+  Précision:          0.3000
+  Rappel:             0.7500
+  F-mesure:           0.4286
+  Average Precision:  0.5667
+  Temps de recherche: 0.0033s
+
+Requête 2: "apprentissage automatique"
+  Précision:          0.4000
+  Rappel:             1.0000
+  F-mesure:           0.5714
+  Average Precision:  0.8304
+  Temps de recherche: 0.0026s
+
+Requête 3: "réchauffement climatique"
+  Précision:          0.1000
+  Rappel:             0.2500
+  F-mesure:           0.1429
+  Average Precision:  0.2500
+  Temps de recherche: 0.0047s
+
+Requête 4: "révolution française"
+  Précision:          0.0000
+  Rappel:             0.0000
+  F-mesure:           0.0000
+  Average Precision:  0.0000
+  Temps de recherche: 0.0057s
+
+Requête 5: "médecine et santé"
+  Précision:          0.0000
+  Rappel:             0.0000
+  F-mesure:           0.0000
+  Average Precision:  0.0000
+  Temps de recherche: 0.0034s
+
+======================================================================
+FIN DU RAPPORT
+======================================================================

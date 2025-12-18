@@ -1,0 +1,8 @@
+{
+  "model": "tfidf",
+  "num_documents": 60,
+  "num_terms": 20521,
+  "avg_doc_length": 4803.316666666667,
+  "has_tfidf": true,
+  "has_bm25": false
+}

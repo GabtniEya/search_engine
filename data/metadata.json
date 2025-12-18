@@ -1,0 +1,542 @@
+[
+  {
+    "doc_id": "doc_1",
+    "title": "Intelligence artificielle",
+    "url": "https://fr.wikipedia.org/wiki/Intelligence_artificielle",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_1.txt",
+    "length": 105201
+  },
+  {
+    "doc_id": "doc_2",
+    "title": "Apprentissage automatique",
+    "url": "https://fr.wikipedia.org/wiki/Apprentissage_automatique",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_2.txt",
+    "length": 43572
+  },
+  {
+    "doc_id": "doc_3",
+    "title": "Réseau de neurones artificiels",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9seau_de_neurones_artificiels",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_3.txt",
+    "length": 26412
+  },
+  {
+    "doc_id": "doc_4",
+    "title": "Traitement automatique des langues",
+    "url": "https://fr.wikipedia.org/wiki/Traitement_du_langage_naturel",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_4.txt",
+    "length": 8003
+  },
+  {
+    "doc_id": "doc_5",
+    "title": "Python (langage)",
+    "url": "https://fr.wikipedia.org/wiki/Python_%28langage%29",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_5.txt",
+    "length": 33854
+  },
+  {
+    "doc_id": "doc_6",
+    "title": "Algorithme",
+    "url": "https://fr.wikipedia.org/wiki/Algorithme",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_6.txt",
+    "length": 14655
+  },
+  {
+    "doc_id": "doc_7",
+    "title": "Base de données",
+    "url": "https://fr.wikipedia.org/wiki/Base_de_donn%C3%A9es",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_7.txt",
+    "length": 29139
+  },
+  {
+    "doc_id": "doc_8",
+    "title": "Physique quantique",
+    "url": "https://fr.wikipedia.org/wiki/Physique_quantique",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_8.txt",
+    "length": 14896
+  },
+  {
+    "doc_id": "doc_9",
+    "title": "Relativité",
+    "url": "https://fr.wikipedia.org/wiki/Relativit%C3%A9",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_9.txt",
+    "length": 123
+  },
+  {
+    "doc_id": "doc_10",
+    "title": "Acide désoxyribonucléique",
+    "url": "https://fr.wikipedia.org/wiki/ADN",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_10.txt",
+    "length": 64578
+  },
+  {
+    "doc_id": "doc_11",
+    "title": "Évolution (biologie)",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89volution_%28biologie%29",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_11.txt",
+    "length": 57422
+  },
+  {
+    "doc_id": "doc_12",
+    "title": "Chimie organique",
+    "url": "https://fr.wikipedia.org/wiki/Chimie_organique",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_12.txt",
+    "length": 10571
+  },
+  {
+    "doc_id": "doc_13",
+    "title": "Astronomie",
+    "url": "https://fr.wikipedia.org/wiki/Astronomie",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_13.txt",
+    "length": 41946
+  },
+  {
+    "doc_id": "doc_14",
+    "title": "Révolution française",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_fran%C3%A7aise",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_14.txt",
+    "length": 100744
+  },
+  {
+    "doc_id": "doc_15",
+    "title": "Seconde Guerre mondiale",
+    "url": "https://fr.wikipedia.org/wiki/Seconde_Guerre_mondiale",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_15.txt",
+    "length": 161423
+  },
+  {
+    "doc_id": "doc_16",
+    "title": "Renaissance",
+    "url": "https://fr.wikipedia.org/wiki/Renaissance",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_16.txt",
+    "length": 69447
+  },
+  {
+    "doc_id": "doc_17",
+    "title": "Empire romain",
+    "url": "https://fr.wikipedia.org/wiki/Empire_romain",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_17.txt",
+    "length": 85608
+  },
+  {
+    "doc_id": "doc_18",
+    "title": "France",
+    "url": "https://fr.wikipedia.org/wiki/France",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_18.txt",
+    "length": 160088
+  },
+  {
+    "doc_id": "doc_19",
+    "title": "France",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9publique_fran%C3%A7aise",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_19.txt",
+    "length": 160088
+  },
+  {
+    "doc_id": "doc_20",
+    "title": "Tunisie",
+    "url": "https://fr.wikipedia.org/wiki/Tunisie",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_20.txt",
+    "length": 121765
+  },
+  {
+    "doc_id": "doc_21",
+    "title": "Paris",
+    "url": "https://fr.wikipedia.org/wiki/Paris",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_21.txt",
+    "length": 220287
+  },
+  {
+    "doc_id": "doc_22",
+    "title": "Sahara",
+    "url": "https://fr.wikipedia.org/wiki/Sahara",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_22.txt",
+    "length": 36686
+  },
+  {
+    "doc_id": "doc_23",
+    "title": "Cinéma",
+    "url": "https://fr.wikipedia.org/wiki/Cin%C3%A9ma",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_23.txt",
+    "length": 156503
+  },
+  {
+    "doc_id": "doc_24",
+    "title": "Musique",
+    "url": "https://fr.wikipedia.org/wiki/Musique",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_24.txt",
+    "length": 52583
+  },
+  {
+    "doc_id": "doc_25",
+    "title": "Littérature",
+    "url": "https://fr.wikipedia.org/wiki/Litt%C3%A9rature",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_25.txt",
+    "length": 26675
+  },
+  {
+    "doc_id": "doc_26",
+    "title": "Philosophie",
+    "url": "https://fr.wikipedia.org/wiki/Philosophie",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_26.txt",
+    "length": 72349
+  },
+  {
+    "doc_id": "doc_27",
+    "title": "Art contemporain",
+    "url": "https://fr.wikipedia.org/wiki/Art_contemporain",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_27.txt",
+    "length": 28572
+  },
+  {
+    "doc_id": "doc_28",
+    "title": "Architecture",
+    "url": "https://fr.wikipedia.org/wiki/Architecture",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_28.txt",
+    "length": 26939
+  },
+  {
+    "doc_id": "doc_29",
+    "title": "Internet",
+    "url": "https://fr.wikipedia.org/wiki/Internet",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_29.txt",
+    "length": 32953
+  },
+  {
+    "doc_id": "doc_30",
+    "title": "Blockchain",
+    "url": "https://fr.wikipedia.org/wiki/Blockchain",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_30.txt",
+    "length": 75032
+  },
+  {
+    "doc_id": "doc_31",
+    "title": "Cloud computing",
+    "url": "https://fr.wikipedia.org/wiki/Cloud_computing",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_31.txt",
+    "length": 30368
+  },
+  {
+    "doc_id": "doc_32",
+    "title": "Cybersécurité",
+    "url": "https://fr.wikipedia.org/wiki/Cybers%C3%A9curit%C3%A9",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_32.txt",
+    "length": 24246
+  },
+  {
+    "doc_id": "doc_33",
+    "title": "5G",
+    "url": "https://fr.wikipedia.org/wiki/5G",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_33.txt",
+    "length": 56087
+  },
+  {
+    "doc_id": "doc_34",
+    "title": "Réalité virtuelle",
+    "url": "https://fr.wikipedia.org/wiki/R%C3%A9alit%C3%A9_virtuelle",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_34.txt",
+    "length": 44643
+  },
+  {
+    "doc_id": "doc_35",
+    "title": "Exploration spatiale",
+    "url": "https://fr.wikipedia.org/wiki/Exploration_spatiale",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_35.txt",
+    "length": 139492
+  },
+  {
+    "doc_id": "doc_36",
+    "title": "Économie",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89conomie",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_36.txt",
+    "length": 284
+  },
+  {
+    "doc_id": "doc_37",
+    "title": "Capitalisme",
+    "url": "https://fr.wikipedia.org/wiki/Capitalisme",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_37.txt",
+    "length": 57874
+  },
+  {
+    "doc_id": "doc_38",
+    "title": "Développement durable",
+    "url": "https://fr.wikipedia.org/wiki/D%C3%A9veloppement_durable",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_38.txt",
+    "length": 92965
+  },
+  {
+    "doc_id": "doc_39",
+    "title": "Football",
+    "url": "https://fr.wikipedia.org/wiki/Football",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_39.txt",
+    "length": 129721
+  },
+  {
+    "doc_id": "doc_40",
+    "title": "Jeux olympiques",
+    "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_40.txt",
+    "length": 46145
+  },
+  {
+    "doc_id": "doc_41",
+    "title": "Tennis",
+    "url": "https://fr.wikipedia.org/wiki/Tennis",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_41.txt",
+    "length": 80119
+  },
+  {
+    "doc_id": "doc_42",
+    "title": "Médecine",
+    "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_42.txt",
+    "length": 15024
+  },
+  {
+    "doc_id": "doc_43",
+    "title": "Vaccination",
+    "url": "https://fr.wikipedia.org/wiki/Vaccination",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_43.txt",
+    "length": 47313
+  },
+  {
+    "doc_id": "doc_44",
+    "title": "Nutrition",
+    "url": "https://fr.wikipedia.org/wiki/Nutrition",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_44.txt",
+    "length": 26576
+  },
+  {
+    "doc_id": "doc_45",
+    "title": "Changement climatique",
+    "url": "https://fr.wikipedia.org/wiki/Changement_climatique",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_45.txt",
+    "length": 83001
+  },
+  {
+    "doc_id": "doc_46",
+    "title": "Biodiversité",
+    "url": "https://fr.wikipedia.org/wiki/Biodiversit%C3%A9",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_46.txt",
+    "length": 48332
+  },
+  {
+    "doc_id": "doc_47",
+    "title": "Énergie renouvelable",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89nergie_renouvelable",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_47.txt",
+    "length": 123503
+  },
+  {
+    "doc_id": "doc_48",
+    "title": "Pollution",
+    "url": "https://fr.wikipedia.org/wiki/Pollution",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_48.txt",
+    "length": 39845
+  },
+  {
+    "doc_id": "doc_49",
+    "title": "Maladie à coronavirus 2019",
+    "url": "https://fr.wikipedia.org/wiki/COVID-19",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_49.txt",
+    "length": 126268
+  },
+  {
+    "doc_id": "doc_50",
+    "title": "Éducation",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89ducation",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_50.txt",
+    "length": 24710
+  },
+  {
+    "doc_id": "doc_51",
+    "title": "Démocratie",
+    "url": "https://fr.wikipedia.org/wiki/D%C3%A9mocratie",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_51.txt",
+    "length": 85913
+  },
+  {
+    "doc_id": "doc_52",
+    "title": "Droits de l'homme",
+    "url": "https://fr.wikipedia.org/wiki/Droits_de_l%27homme",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_52.txt",
+    "length": 60506
+  },
+  {
+    "doc_id": "doc_53",
+    "title": "Robotique",
+    "url": "https://fr.wikipedia.org/wiki/Robotique",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_53.txt",
+    "length": 50599
+  },
+  {
+    "doc_id": "doc_54",
+    "title": "Informatique",
+    "url": "https://fr.wikipedia.org/wiki/Informatique",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_54.txt",
+    "length": 52831
+  },
+  {
+    "doc_id": "doc_55",
+    "title": "Mathématiques",
+    "url": "https://fr.wikipedia.org/wiki/Math%C3%A9matiques",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_55.txt",
+    "length": 38674
+  },
+  {
+    "doc_id": "doc_56",
+    "title": "Biotechnologie",
+    "url": "https://fr.wikipedia.org/wiki/Biotechnologie",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_56.txt",
+    "length": 16220
+  },
+  {
+    "doc_id": "doc_57",
+    "title": "Génie génétique",
+    "url": "https://fr.wikipedia.org/wiki/Ing%C3%A9nierie_g%C3%A9n%C3%A9tique",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_57.txt",
+    "length": 19783
+  },
+  {
+    "doc_id": "doc_58",
+    "title": "Neurosciences",
+    "url": "https://fr.wikipedia.org/wiki/Neurobiologie",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_58.txt",
+    "length": 15901
+  },
+  {
+    "doc_id": "doc_59",
+    "title": "Microbiologie",
+    "url": "https://fr.wikipedia.org/wiki/Microbiologie",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_59.txt",
+    "length": 21002
+  },
+  {
+    "doc_id": "doc_60",
+    "title": "Immunologie",
+    "url": "https://fr.wikipedia.org/wiki/Immunologie",
+    "source": "Wikipedia",
+    "date": "2025-12-15",
+    "filepath": "data/documents\\doc_60.txt",
+    "length": 36915
+  }
+]

@@ -1,0 +1,6 @@
+query_id,query_text,relevant_docs
+1,intelligence artificielle,doc_1;doc_2;doc_3;doc_7
+2,apprentissage automatique,doc_1;doc_2;doc_4;doc_5
+3,réchauffement climatique,doc_40;doc_41;doc_42;doc_45
+4,révolution française,doc_10;doc_11;doc_12
+5,médecine et santé,doc_50;doc_51;doc_52;doc_53
