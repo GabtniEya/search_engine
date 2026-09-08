@@ -194,11 +194,3 @@ Le fichier `tests/ground_truth.csv` contient les requêtes de test :
 - Indexation distribuée
 - Recherche multi-lingue
 
-## 👥 Auteur
-
-**Votre Nom**  
-Projet de Recherche d'Information - 2024
-
-## 📄 Licence
-
-MIT License
